@@ -1,0 +1,15 @@
+import { useState } from "react"
+
+function App() {
+  const [count, setCount] = useState(0)
+  return (
+    <>  
+    <p>Hello world!</p>
+    <button onClick = {() => setCount(count+1) }>
+    {count}
+    </button>
+    </>
+  )
+}
+
+export default App
